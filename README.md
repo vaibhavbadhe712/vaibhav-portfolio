@@ -1,40 +1,20 @@
-# 🚀 Vaibhav Badhe — Senior Flutter Developer Portfolio
+# Vaibhav Badhe — Senior Flutter Developer
 
-An ultra-modern, high-performance, and responsive developer portfolio built with **React**, **Vite**, **Tailwind CSS**, **Lucide Icons**, and **Framer Motion**.
+[Live portfolio](https://vaibhavbadhe.vercel.app/) · [Previous design](https://github.com/vaibhavbadhe712/vaibhav-portfolio/tree/dev)
 
----
+The portfolio showcases mobile apps, open-source packages, technical skills and certifications. The site uses HTML, CSS and JavaScript with Vite.
 
-## 🌟 Key Features
+## Local development
 
-- **⚡ Sleek Dark Theme:** Premium developer aesthetics with glassmorphic cards, custom radial glows, and responsive layout.
-- **📱 Simulated Flutter Phone Mockup:** Interactive switcher in the Hero section showcasing real production apps (BAAP CRM, Simplify VMS, Goyant).
-- **📦 Open Source pub.dev Showcase:** Dedicated spotlight for `toast_service` package with 1-click command copy and interactive in-browser toast simulations.
-- **🏆 10+ Production Apps:** Filterable showcase across Enterprise, CRM, Education, Travel, and Fintech with deep-dive modal windows.
-- **📄 Interactive Resume Viewer & Download:** Embedded PDF viewer with celebratory confetti animations upon download.
-- **🎯 Architecture & Clean Code:** Dedicated section on Clean Architecture (Domain, Data, Presentation) and production resilience.
-- **💬 Direct Contact & WhatsApp:** Working message form, direct mailto fallback, and instant WhatsApp chat link.
+Use Node.js 22 or later. Run `npm ci` and then `npm run dev`. Open [localhost:3000](http://localhost:3000).
 
----
+- Edit sections, skills, certificates and metadata in `index.html`.
+- Update the project details and interactions in `src/portfolio.js`.
+- Edit typography, layout and motion in `src/index.css`.
+- Store the résumé, fonts, app previews and certificate images in `public/`. Keep the license files with their assets.
 
-## 🛠️ Quick Start
+## Production
 
-### 1. Run Development Server
-```bash
-npm run dev
-```
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Run `npm run build` and then `npm run preview` to check the production site. Vercel uses the build command and the `dist/` output directory specified in `vercel.json`.
 
-### 2. Build for Production
-```bash
-npm run build
-```
-Creates an optimized, production-ready bundle in the `dist/` directory.
-
-### 3. Deploy to Vercel / Netlify / GitHub Pages
-- **Vercel:** Just import this folder into [Vercel](https://vercel.com) and deploy in 1-click.
-- **Netlify:** Drag and drop the `dist/` folder or connect via GitHub.
-- **GitHub Pages:** Push to GitHub and deploy with GitHub Actions.
-
----
-
-Designed & Architected for **Vaibhav Badhe** 🚀
+The `main` branch contains the current portfolio. The `dev` branch preserves the earlier React version.
